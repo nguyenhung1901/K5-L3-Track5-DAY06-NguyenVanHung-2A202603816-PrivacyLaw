@@ -1,2 +1,14 @@
-buoc,tu,den,truong,vi_tri_den,ben_nhan,ghi_chu
-A1,app_tai_xe,kho_tai_xe,thoi_diem_quet,VN,CASECO,"Ví dụ: sửa, thêm trường, rồi viết tiếp các mũi tên còn lại"
+﻿buoc,tu,den,truong,vi_tri_den,ben_nhan,ghi_chu
+A1,tai_xe,app_tai_xe,tai_xe_id;anh_khuon_mat;thoi_diem_quet,VN,CASECO,Ảnh mặt chụp mỗi đầu ca; chính sách hiện tại buộc quét
+A2,kho_ho_so_tai_xe,app_tai_xe,anh_cccd,VN,CASECO,Ảnh CCCD đã lưu từ lúc tuyển; chưa chứng minh sự cần thiết gửi lại mỗi ca
+A3,app_tai_xe,facecheck_sg,anh_khuon_mat;anh_cccd,NUOC_NGOAI,BEN_XU_LY,API của FaceCheck Pte. Ltd. đặt tại Singapore; nhà cung cấp hiện giữ ảnh tối đa 90 ngày
+A4,facecheck_sg,kho_tai_xe,vector_khuon_mat;ket_qua_khop,VN,CASECO,Kết quả đối chiếu trả về từ nhà cung cấp; kho tài xế đặt tại TP.HCM
+A5,app_tai_xe,kho_tai_xe,anh_khuon_mat;thoi_diem_quet;tai_xe_id,VN,CASECO,CaseCo lưu ảnh và thời điểm quét theo đặc tả; chưa có TTL
+A6,kho_tai_xe,dich_vu_khoa_tai_khoan,tai_xe_id;ket_qua_khop,VN,CASECO,Hai lần không khớp liên tiếp tự khóa tài khoản; có nguy cơ khóa nhầm
+B1,app_tai_xe,kho_tai_xe,tai_xe_id;toa_do_gps;toc_do;gia_toc,VN,CASECO,"Đẩy mỗi 5 phút, nguồn GPS 1 giây và gia tốc 50Hz kể cả khi không chở khách"
+B2,kho_tai_xe,mo_hinh_safescore,tai_xe_id;toa_do_gps;toc_do;gia_toc,VN,CASECO,Mô hình tính điểm an toàn theo tuần
+B3,mo_hinh_safescore,kho_tai_xe,tai_xe_id;diem_an_toan,VN,CASECO,Điểm 0–100 từ hành vi lái xe
+B4,kho_tai_xe,he_thong_xep_chuyen,tai_xe_id;diem_an_toan;muc_uu_tien,VN,CASECO,Điểm thấp dẫn tới ít cuốc hơn; cần rà soát quyết định ảnh hưởng thu nhập
+B5,kho_tai_xe,bo_phan_thuong_ky_luat,tai_xe_id;diem_an_toan,VN,CASECO,"Dùng để xét thưởng tháng và kỷ luật, mục đích cần đánh giá độc lập"
+C1,kho_tai_xe,sao_luu_singapore,anh_khuon_mat;vector_khuon_mat;ket_qua_khop;thoi_diem_quet;toa_do_gps;toc_do;gia_toc;diem_an_toan;muc_uu_tien,NUOC_NGOAI,BEN_XU_LY,"Sao lưu hằng đêm đến Singapore; cần kiểm tra hợp đồng, hồ sơ chuyển và thời hạn giữ backup"
+C2,app_tai_xe,sdk_phan_tich_chua_ro,danh_ba_dien_thoai;danh_sach_ung_dung,NUOC_NGOAI,BEN_THU_BA,ĐỊA ĐIỂM CHƯA XÁC MINH: tạm phân loại nước ngoài để cảnh báo; chưa xác minh SDK có truyền ra máy chủ hay chỉ đọc cục bộ

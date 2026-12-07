@@ -1,2 +1,6 @@
-ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
-P1,Chống cho mượn tài khoản tài xế,,,,
+﻿ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
+P1,Chống cho mượn tài khoản bằng xác minh khuôn mặt đầu ca,THOA_THUAN,tai_xe_id;anh_khuon_mat;anh_cccd;vector_khuon_mat;ket_qua_khop;thoi_diem_quet,Luật 91/2025/QH15 Điều 19 khoản 1 điểm d; chỉ khi chứng minh xử lý là cần thiết để thực hiện thỏa thuận,"Căn cứ là giả định cần kiểm chứng; quét sinh trắc bắt buộc mỗi ca và gửi CCCD không mặc nhiên cần thiết, phải cung cấp phương án thay thế"
+P2,Đánh giá an toàn chuyến đi trong thời gian thực hiện chuyến,THOA_THUAN,tai_xe_id;toa_do_gps;toc_do;gia_toc;diem_an_toan,Luật 91/2025/QH15 Điều 19 khoản 1 điểm d; phạm vi chỉ có thể xét trong chuyến và dữ liệu tối thiểu,Điều kiện chưa đạt: app đang ghi liên tục kể cả khi không chở khách; 50Hz gia tốc có thể vượt nhu cầu
+P3,Tự động giảm ưu tiên nhận chuyến theo điểm SafeScore,KHONG_CO,tai_xe_id;diem_an_toan;muc_uu_tien,Luật 91/2025/QH15 Điều 9 và Điều 19; hiện chưa chứng minh căn cứ riêng cho thay đổi thứ tự phân chuyến,"Ảnh hưởng trực tiếp số cuốc và thu nhập; chưa có cơ chế giải trình, kiểm tra sai số, phản biện và can thiệp của con người"
+P4,Dùng điểm để xét thưởng và kỷ luật tài xế,KHONG_CO,tai_xe_id;diem_an_toan,Luật 91/2025/QH15 Điều 9 và Điều 19; cần rà soát căn cứ và minh bạch mục đích sử dụng,Không suy ra quyền dùng điểm để kỷ luật chỉ từ mục tiêu an toàn; cần quy trình công bằng và kiểm soát quyết định
+P5,FaceCheck sử dụng ảnh đầu vào để cải thiện mô hình riêng,KHONG_CO,anh_khuon_mat,"Luật 91/2025/QH15 Điều 9; đây là mục đích riêng, không được bao trùm bởi xác minh tài xế",Điều khoản vendor có thể sử dụng ảnh ẩn danh chưa chứng minh ẩn danh không thể tái nhận dạng; yêu cầu cấm hoặc thỏa thuận riêng hợp lệ

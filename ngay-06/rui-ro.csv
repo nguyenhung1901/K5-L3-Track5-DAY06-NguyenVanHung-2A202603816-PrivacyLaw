@@ -1,2 +1,12 @@
-ma,rui_ro,loai,kha_nang,muc_hai,bien_phap,owner,kha_nang_sau,muc_hai_sau
-R1,Ảnh khuôn mặt bị lộ từ nhà cung cấp,LO_LOT,2,3,Hợp đồng xử lý dữ liệu; xóa ảnh sau 24 giờ,Trưởng vận hành tài xế,1,3
+﻿ma,rui_ro,loai,kha_nang,muc_hai,bien_phap,owner,kha_nang_sau,muc_hai_sau
+R1,Lộ ảnh và vector khuôn mặt từ CaseCo hoặc FaceCheck,LO_LOT,3,3,"Điều kiện trước vận hành: cấm giữ ảnh đầu vào 90 ngày; xóa ngay sau kiểm tra; mã hóa, RBAC, kiểm thử bảo mật, DPA và kiểm toán xóa",Giám đốc Vận hành tài xế,2,3
+R2,"Chuyển ảnh/CCCD và bản sao lưu sang Singapore thiếu hồ sơ, kiểm soát bên nhận",CHUYEN_NUOC_NGOAI,3,3,"Lập hồ sơ chuyển xuyên biên giới; hợp đồng nhà xử lý, quản lý nhà thầu phụ, nơi lưu, hạn xóa; tạm ngưng chuyển trước khi hoàn tất",Giám đốc Tuân thủ dữ liệu,2,3
+R3,"Khóa tài khoản tự động do nhận diện nhầm, mất thu nhập",QUYET_DINH_TU_DONG,3,3,"Ngừng tự khóa theo 2 lần không khớp; xác minh bổ sung độc lập và duyệt thủ công trước quyết định; SLA khiếu nại, cơ chế bồi hoàn",Giám đốc Vận hành tài xế,1,3
+R4,"Điểm SafeScore sai làm giảm ưu tiên chuyến, ảnh hưởng thu nhập hoặc kỷ luật",QUYET_DINH_TU_DONG,3,3,"Không tự động hạ ưu tiên khi chưa kiểm định sai số; rà soát dữ liệu theo ngữ cảnh, tài xế được xem/giải trình; hội đồng nghiệp vụ duyệt",Giám đốc Điều phối vận hành,2,3
+R5,"Thu GPS, tốc độ và gia tốc khi không có chuyến, thu quá mức cần thiết",THU_THUA,3,3,Tắt thu ngoài chuyến; giảm tần suất/độ phân giải theo mục tiêu đo; xử lý trên thiết bị và chỉ gửi sự kiện tổng hợp,Trưởng bộ phận An toàn vận hành,1,3
+R6,SDK truy cập danh bạ và danh sách ứng dụng ngoài mục đích rõ ràng,THU_THUA,3,3,"Tắt quyền SDK mặc định; kiểm tra permission và gói mạng, xác minh bên nhận/nơi lưu, xóa dữ liệu đã thu và chặn thu trở lại",Trưởng Sản phẩm ứng dụng tài xế,1,3
+R7,FaceCheck tái sử dụng ảnh để huấn luyện mô hình ngoài mục đích xác thực,SAI_MUC_DICH,3,3,"Cấm dùng lại trong DPA, kiểm tra xóa vector/ảnh và dữ liệu dẫn xuất, đánh giá ẩn danh; chỉ xem xét mục đích mới với căn cứ riêng",Giám đốc Tuân thủ dữ liệu,1,3
+R8,"Ảnh và GPS không có thời hạn lưu, bản sao lưu kéo dài vô hạn",LUU_QUA_HAN,3,3,"Ban hành lịch lưu theo mục đích, thiết lập TTL xóa cả bản sao/backup, biên bản xác nhận xóa và kiểm tra phục hồi",Giám đốc Vận hành tài xế,2,3
+R9,Tài xế không được tự nguyện chọn và khó khiếu nại quyết định bất lợi,KHONG_MINH_BACH,3,3,"Thông báo riêng từng mục đích, lựa chọn phương án xác thực thay thế, cung cấp lý do điểm/khóa, cơ chế khiếu nại độc lập",Giám đốc Nhân sự đối tác tài xế,2,3
+R10,Sai số GPS/cảm biến và gian lận thiết bị làm điểm không chính xác,SAI_SOT,3,2,Đánh giá độ chính xác theo thiết bị/điều kiện đường; lọc ngoại lệ; đối soát tình huống và cho sửa khi có bằng chứng,Trưởng bộ phận An toàn vận hành,2,2
+R11,Phát hiện lộ dữ liệu nhạy cảm nhưng thông báo muộn,LO_LOT,2,3,"Diễn tập playbook báo tài xế trong 72 giờ, báo cơ quan theo mẫu, FaceCheck và nhà backup phải báo CaseCo ngay theo SLA",Giám đốc Tuân thủ dữ liệu,1,3

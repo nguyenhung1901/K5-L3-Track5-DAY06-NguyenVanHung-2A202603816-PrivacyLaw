@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "Bảng 12 dòng: tuổi gộp theo thập kỷ, giữ quận và giới tính; mục tiêu k>=3, l>=1. Cần ghi nhận nhóm có l=1 trong lab-6.md, không công bố là hoàn toàn vô danh.",
+  "_ghi_chu": "Bảng 12 dòng: tuổi gộp theo thập kỷ, giữ quận và giới tính. Mục tiêu k >= 3 và l >= 1. Cần nêu rõ nhóm có l = 1 trong lab-6.md, không kết luận dữ liệu đã hoàn toàn vô danh.",
   "tap": "12",
   "k": 3,
   "l": 1,

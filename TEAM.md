@@ -1,8 +1,7 @@
 # TEAM · Track 5 · Day 06
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo DPIA của chúng tôi**
+- **Tên nhóm:** Bài làm cá nhân
+- **Lớp:** K5-L3-Track 5
 
 ## Thành viên
 
@@ -10,25 +9,22 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | `@nguyenhung1901` | | | Hoàn thành ba chu trình, lập DPIA FaceCheck và SafeScore, viết Capstone gợi ý điểm đến, chạy các script kiểm tra. |
 
 ## Vai trong ba chu trình và Lab 6
 
-Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to đặc tả và yêu cầu, giữ giờ, đối chiếu luật trên slide), **Người chạy** (chạy script, ghi kết quả vào `ngay-06/lab-6.md`).
+Vai của bài nhóm gồm **Người gõ**, **Người đọc** và **Người chạy**. Với bài làm cá nhân, một người đảm nhiệm cả ba vai ở từng phần.
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · cơ sở pháp lý | | | |
-| Chu trình 2 · yêu cầu của chủ thể | | | |
-| Chu trình 3 · k-ẩn danh | | | |
-| Lab 6 | | | |
+| Chu trình 1 · cơ sở pháp lý | `@nguyenhung1901` | `@nguyenhung1901` | `@nguyenhung1901` |
+| Chu trình 2 · yêu cầu của chủ thể | `@nguyenhung1901` | `@nguyenhung1901` | `@nguyenhung1901` |
+| Chu trình 3 · k-ẩn danh | `@nguyenhung1901` | `@nguyenhung1901` | `@nguyenhung1901` |
+| Lab 6 | `@nguyenhung1901` | `@nguyenhung1901` | `@nguyenhung1901` |
 
 ## INDIVIDUAL
 
-Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+### @nguyenhung1901
 
-### @ten-github
-
-- Việc đã làm:
-- Điều học được:
+- **Việc đã làm:** Đối chiếu tình huống với cơ sở pháp lý, kiểm tra việc đồng ý và quyền của chủ thể, thiết lập k-ẩn danh, lập sơ đồ luồng dữ liệu và đánh giá rủi ro DPIA. Viết Capstone và chạy `py -m labkit --capstone` để rà soát kết quả.
+- **Điều học được:** Một tập dữ liệu đạt k = 3 vẫn có thể lộ thuộc tính khi l = 1. Sự đồng ý hay thỏa thuận cho dịch vụ đặt xe cũng không tự động cho phép dùng lịch sử chuyến để huấn luyện một mô hình mới.
