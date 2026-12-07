@@ -1,9 +1,9 @@
-ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+﻿ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU;AN_TOAN,"Theo Điều 19 khoản 1 điểm d Luật 91/2025/QH15, vị trí đón/trả cần thiết để thực hiện thỏa thuận đặt xe và tính cước; chỉ xử lý dữ liệu trong phạm vi phục vụ chuyến đi."
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,DONG_Y,DUNG_MUC_DICH;TRACH_NHIEM,"Theo Điều 9 khoản 2 và 4, tiếp thị cần sự đồng ý hợp lệ theo mục đích riêng; khách chưa bật nhận tiếp thị nên không thể lấy thỏa thuận đặt xe làm căn cứ gửi SMS quảng cáo."
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,DONG_Y,DUNG_MUC_DICH;TOI_THIEU;TRACH_NHIEM,"Theo Điều 9 khoản 3 và 4 Luật 91/2025 cùng Điều 6 khoản 3 Nghị định 356/2025, ô bật sẵn không thể hiện đồng ý hợp lệ; việc đọc danh bạ còn ảnh hưởng dữ liệu của các liên hệ."
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,CO_QUAN_NHA_NUOC,DUNG_MUC_DICH;TOI_THIEU;AN_TOAN;TRACH_NHIEM,Điều 19 khoản 1 điểm c và Điều 17 khoản 1 điểm đ cho phép cung cấp theo yêu cầu cơ quan nhà nước có thẩm quyền; phải xác minh văn bản hợp pháp và chỉ giao hành trình trong phạm vi được yêu cầu.
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH;AN_TOAN;TRACH_NHIEM,Điều 7 khoản 6 cấm mua bán dữ liệu cá nhân trừ khi luật có quy định khác; bán lịch sử chuyến cho bên bảo hiểm định phí là mục đích mới và đề bài không nêu ngoại lệ hợp pháp.
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU;AN_TOAN,Điều 3 khoản 3 yêu cầu lưu dữ liệu trong thời gian phù hợp mục đích; giữ ảnh khuôn mặt vô thời hạn sau khi tài xế nghỉ chỉ để phòng khi cần không chứng minh được nhu cầu hay căn cứ lưu giữ.
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU;AN_TOAN,Điều 19 khoản 1 điểm d có thể áp dụng cho khâu tổng hợp dữ liệu để điều phối dịch vụ; kết luận này chỉ đúng khi dữ liệu đầu vào được xử lý hợp pháp và số liệu gộp thực sự không thể tái nhận dạng.
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,DUNG_MUC_DICH;TOI_THIEU;AN_TOAN,"Theo Điều 19 khoản 1 điểm a, khi khách kích hoạt SOS trong tình huống cấp bách, chia sẻ vị trí với người thân để bảo vệ an toàn có thể không cần xin đồng ý riêng; phải giới hạn người nhận và thời gian."
