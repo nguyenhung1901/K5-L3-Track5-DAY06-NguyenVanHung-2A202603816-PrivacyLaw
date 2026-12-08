@@ -9,7 +9,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | `@nguyenhung1901` | | | Hoàn thành ba chu trình, lập DPIA FaceCheck và SafeScore, viết Capstone gợi ý điểm đến, chạy các script kiểm tra. |
+| 1 | `@nguyenhung1901` | Nguyễn Văn Hùng | 2A202603816 | Hoàn thành ba chu trình, lập DPIA FaceCheck và SafeScore, viết Capstone gợi ý điểm đến, chạy các script kiểm tra. |
 
 ## Vai trong ba chu trình và Lab 6
 
